@@ -4,7 +4,7 @@
 
 Version supportée :
 
-- 1.16
+- 1.18
 
 D'autres versions sont supportées disponible sur : https://buildmyworld.fr/resources
 
