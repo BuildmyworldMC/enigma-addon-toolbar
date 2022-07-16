@@ -1,5 +1,10 @@
 # Changelog
 
+1.19 v1.0
+-------
+- Aucun changement
+
+
 1.18 v1.0
 -------
 - Aucun changement
