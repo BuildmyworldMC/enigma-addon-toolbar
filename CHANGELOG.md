@@ -1,5 +1,10 @@
 # Changelog
 
+1.21.5 v1.0
+-------
+- Mise a jour du parametre format pour supporter la 1.21.5
+
+
 1.21.4 v1.0
 -------
 - Mise a jour du parametre format pour supporter la 1.21.4
