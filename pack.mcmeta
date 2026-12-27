@@ -1,8 +1,8 @@
 {
   "pack": {
-	"pack_format": 88,
-	"min_format": 76,
-    "max_format": 88,
+    "pack_format": 97,
+    "min_format": 84,
+    "max_format": 97,
     "description": "Toolbar Addon - Enigma 26.2 Edition Buildmyworld"
   }
 }
